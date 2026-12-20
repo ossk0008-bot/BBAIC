@@ -1,0 +1,143 @@
+<resources>
+    <string name="app_name">BBAIC</string>
+    <string name="app_subtitle">Bibek Bikash AI Camera</string>
+    <string name="phase_one_badge">PHASE 8 · AI COACH · PHOTO EDITOR</string>
+
+    <!-- Permission Gate -->
+    <string name="perm_title">Optical Access Required</string>
+    <string name="perm_body">BBAIC requires camera permission for live preview, photo capture, Live Photo motion buffering, Pro manual controls, and video recording. Microphone permission is requested only if you enable audio in Video mode.</string>
+    <string name="perm_denied_body">Camera permission was declined. Enable camera access to use the viewfinder, capture photos, and record video.</string>
+    <string name="perm_grant_cta">Enable Camera</string>
+    <string name="perm_settings_cta">Open App Settings</string>
+
+    <!-- Viewfinder HUD -->
+    <string name="cd_torch_toggle">Toggle preview torch</string>
+    <string name="cd_flash_toggle">Cycle flash mode</string>
+    <string name="cd_grid_toggle">Cycle viewfinder grid</string>
+    <string name="cd_horizon_toggle">Toggle horizon level</string>
+    <string name="cd_ai_coach">Open AI Photographer</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_capabilities">Inspect camera hardware capabilities</string>
+    <string name="cd_flip_camera">Switch front or rear camera</string>
+    <string name="cd_orientation_lock">Toggle UI orientation lock</string>
+    <string name="cd_timer_toggle">Cycle capture timer</string>
+    <string name="cd_gallery">Open gallery</string>
+    <string name="cd_shutter_photo">Capture photo</string>
+    <string name="cd_shutter_video_start">Start video recording</string>
+    <string name="cd_shutter_video_stop">Stop video recording</string>
+    <string name="cd_burst_photo">Burst capture 5 photos</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_audio_toggle">Toggle microphone audio for video</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_delete_media">Delete media item</string>
+    <string name="torch_unavailable">No flash unit</string>
+    <string name="dismiss">Got it</string>
+
+    <!-- Modes -->
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_live">LIVE</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_video">VIDEO</string>
+
+    <!-- Live Photo & Horizon Correction -->
+    <string name="live_photo_hold_hint">LIVE · Tap or hold</string>
+    <string name="live_photo_stop_label">LIVE · Playing</string>
+    <string name="live_photo_loop_label">Loop</string>
+    <string name="cd_live_loop_toggle">Toggle smooth Live Photo loop playback</string>
+    <string name="live_photo_clip_unavailable">Motion clip unavailable — re-shoot in LIVE mode</string>
+    <string name="video_playback_unavailable">Unable to play this video</string>
+    <string name="video_playback_unavailable_hint">The file may be moved, deleted, or use an unsupported codec.</string>
+    <string name="video_encoder_unavailable">Video recording unavailable — no supported EncoderProfiles on this camera.</string>
+    <string name="live_photo_export_jpg">Export JPEG</string>
+    <string name="live_photo_export_mp4">Export MP4</string>
+    <string name="live_photo_pipeline_note">Saved in DCIM/BBAIC as single-file Motion Photo 1.0 (MVIMG_*.jpg). Choose Real Live to send the native container or MP4 Video for guaranteed motion playback.</string>
+    <string name="share_with_motion_header">SHARE WITH MOTION (MP4)</string>
+    <string name="share_format_header">SHARE FORMAT</string>
+    <string name="share_mode_real_live">Real Live</string>
+    <string name="share_mode_mp4">MP4 Video</string>
+    <string name="share_real_live_tip">Sends the original MVIMG_*.jpg Motion Photo. Note: some Android versions of TikTok/Instagram flatten XMP Motion Photos into stills — switch to MP4 Video if motion disappears.</string>
+    <string name="share_mp4_tip">Extracts the embedded 3s H.264 clip so motion plays smoothly on TikTok, Instagram, and Facebook.</string>
+    <string name="share_video_header">QUICK SHARE VIDEO</string>
+    <string name="share_target_tiktok">TikTok</string>
+    <string name="share_target_instagram">Instagram</string>
+    <string name="share_target_facebook">Facebook</string>
+    <string name="share_target_more">More</string>
+    <string name="share_save_mp4_copy">Save MP4</string>
+    <string name="keyframe_action">Cover</string>
+    <string name="keyframe_picker_title">Key-Frame Cover Picker</string>
+    <string name="keyframe_picker_subtitle">Scrub the 3-second motion clip and save your sharpest frame as a standalone JPEG in DCIM/BBAIC.</string>
+    <string name="keyframe_save_cta">Save Cover Frame</string>
+    <string name="pro_lut_header">LUT</string>
+    <string name="viewer_saved_in_dcim">DCIM/BBAIC</string>
+    <string name="horizon_straighten_action">Straighten</string>
+    <string name="horizon_straighten_title">Post-Processing Horizon Correction</string>
+    <string name="horizon_straighten_subtitle">Function D — rotates and auto-crops pixels to a new copy while keeping your original untouched.</string>
+    <string name="horizon_save_copy">Save Leveled Copy</string>
+
+    <!-- Zoom taxonomy -->
+    <string name="zoom_kind_optical">OPT</string>
+    <string name="zoom_kind_digital">DIG</string>
+    <string name="zoom_kind_physical">LENS</string>
+
+    <!-- Capabilities Sheet -->
+    <string name="caps_title">Hardware Capabilities</string>
+    <string name="caps_subtitle">Queried live from Camera2, StreamConfigurationMap &amp; MediaCodecList</string>
+    <string name="caps_not_supported">Not supported on this sensor / API</string>
+    <string name="caps_extensions_deferred">Deferred (camera-extensions optional in later phase)</string>
+
+    <!-- Gallery & Device Gallery Integration -->
+    <string name="gallery_title">Gallery</string>
+    <string name="gallery_empty_title">No captures yet</string>
+    <string name="gallery_empty_body">Capture a photo, Live Photo, or video — sync BBAIC albums, open your phone Gallery, or import with the zero-permission Photo Picker.</string>
+    <string name="gallery_pick_external">Import Media</string>
+    <string name="gallery_browse_phone">Phone Gallery</string>
+    <string name="gallery_open_in_device">Open in device gallery</string>
+    <string name="gallery_sync_device">Sync device gallery</string>
+    <string name="gallery_delete_confirm_title">Delete Item?</string>
+    <string name="gallery_delete_confirm_body">This removes the item from your BBAIC library and device MediaStore when owned by BBAIC.</string>
+    <string name="gallery_delete_action">Delete</string>
+    <string name="gallery_cancel">Cancel</string>
+
+    <!-- AI Photographer (Phases 6–7) -->
+    <string name="ai_coach_title">AI Photographer</string>
+    <string name="ai_analyze_action">AI Analyze</string>
+    <string name="ai_analyze_cta">Analyze Photo with Groq AI</string>
+    <string name="ai_analyzing_label">Analyzing via HTTPS proxy…</string>
+    <string name="ai_choose_photo">Pick Photo</string>
+    <string name="ai_no_photo_hint">Select a photo from your camera or device gallery to analyze.</string>
+    <string name="ai_goal_label">Optional focus or question</string>
+    <string name="ai_goal_hint">e.g. Better golden-hour portrait exposure</string>
+    <string name="ai_consent_copy">I consent to upload this resized photo with EXIF metadata (GPS, device info) stripped client-side to my configured HTTPS proxy. Images are not retained without authorization.</string>
+    <string name="ai_proxy_needed_title">HTTPS Proxy Not Configured</string>
+    <string name="ai_proxy_needed_body">BBAIC keeps zero Groq API keys inside the APK. Deploy the included backend/ proxy with GROQ_API_KEY and enter its HTTPS URL in Settings to enable live AI coaching.</string>
+    <string name="ai_configure_proxy_cta">Open Proxy Settings</string>
+    <string name="ai_apply_settings_cta">Apply Suggested Settings to Pro</string>
+    <string name="ai_live_consent_title">Enable Live AI Enhance?</string>
+    <string name="ai_live_consent_body">BBAIC will periodically capture a downscaled preview frame, strip all EXIF metadata on-device, and send it to your configured HTTPS proxy using %1$s for real-time shooting suggestions. No API keys are stored in the app, and frames are never saved without permission.</string>
+    <string name="ai_live_consent_enable">Enable AI Live</string>
+
+    <!-- Photo Editor (Phase 8) -->
+    <string name="editor_title">Photo Editor</string>
+    <string name="editor_action">Edit</string>
+    <string name="editor_non_destructive_note">Saves new copy to Pictures/BBAIC · original preserved</string>
+    <string name="editor_save_copy_cta">Save Edited Copy</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_profile_section">Performance Profile</string>
+    <string name="profile_standard">Standard</string>
+    <string name="profile_standard_desc">Optimized for 4 GB RAM devices: balanced preview sizing and lighter sensor cadence.</string>
+    <string name="profile_pro">Pro</string>
+    <string name="profile_pro_desc">Higher-resolution preview targets and full telemetry refresh rate.</string>
+    <string name="settings_viewfinder_section">Viewfinder Defaults</string>
+    <string name="settings_ai_proxy_section">Groq AI Backend Proxy</string>
+    <string name="settings_proxy_url_label">HTTPS Proxy Endpoint URL</string>
+    <string name="settings_proxy_url_hint">https://your-bbaic-proxy.example.com</string>
+    <string name="settings_vision_model_label">Primary Vision &amp; Text Model</string>
+    <string name="settings_text_model_label">Optional Text Model</string>
+    <string name="settings_consent_label">Require consent before frame upload</string>
+    <string name="settings_consent_desc">Strips EXIF metadata client-side and never uploads frames without explicit permission.</string>
+    <string name="settings_test_proxy">Test Proxy Connection</string>
+    <string name="settings_save_proxy">Save Config</string>
+    <string name="settings_security_note">Zero Groq API keys or static client secrets are embedded in this APK. Production proxies require HTTPS plus verified JWT/OIDC or Play Integrity authentication, enforce rate limits and quotas, strip EXIF metadata, and never retain images without authorization. The camera preview never depends on network availability.</string>
+</resources>

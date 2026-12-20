@@ -1,0 +1,19 @@
+{
+  "name": "bbaic-groq-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference authenticated HTTPS backend proxy for BBAIC (Bibek Bikash AI Camera). Keeps GROQ_API_KEY exclusively server-side with JWT/OIDC auth, rate limits, quotas, EXIF stripping, zero image retention, and server-side model availability checks.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/proxy.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "jose": "^6.0.11",
+    "zod": "^3.25.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

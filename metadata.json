@@ -1,0 +1,6 @@
+{
+  "name": "BBAIC",
+  "description": "Bibek Bikash AI Camera — native Android CameraX and Camera2 viewfinder foundation with hardware capability inspection, horizon level guidance, and secure Groq AI proxy configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
